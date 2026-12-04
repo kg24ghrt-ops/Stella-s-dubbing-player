@@ -1,6 +1,5 @@
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
 }
 android {
     namespace = "com.example.stellasdubbingplayer"
@@ -32,7 +31,7 @@ android {
         }
     }
 
-    ndkVersion = "28.2.13676358"
+    ndkVersion = "30.0.16248370"
 
     externalNativeBuild {
         cmake {
@@ -43,9 +42,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
-    }
-    kotlinOptions {
-        jvmTarget = "17"
     }
     buildFeatures {
         viewBinding = true
